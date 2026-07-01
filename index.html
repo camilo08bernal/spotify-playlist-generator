@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Playlists - Nexo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Generador de Playlists</h1>
+    <p>Encuentra tu próxima playlist según tu mood</p>
+  </header>
+
+  <main>
+
+    <section id="buscador">
+      <input type="text" id="inputBusqueda" placeholder="Busca una canción, artista o género...">
+      <button id="btnBuscar">Buscar</button>
+    </section>
+
+    <section id="generos">
+      <h2>O elige un mood</h2>
+      <div class="botones-genero">
+        <button class="genero" data-genero="hip-hop">Hip Hop</button>
+        <button class="genero" data-genero="reggaeton">Reggaetón</button>
+        <button class="genero" data-genero="vallenato">Vallenato</button>
+        <button class="genero" data-genero="salsa">Salsa</button>
+        <button class="genero" data-genero="pop">Pop-Folk</button>
+        <button class="genero" data-genero="electronica">Electrónica</button>
+      </div>
+    </section>
+
+    <section id="resultados">
+      <h2>Resultados</h2>
+      <div id="listaResultados" class="grid-canciones">
+        <!-- Aquí se van a insertar las canciones dinámicamente con JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 - Dev Milo Ber
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
